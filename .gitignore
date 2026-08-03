@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv310/
+venv/
+env/
+
+# Buildozer
+.buildozer/
+bin/
+
+# Build outputs
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+
+# Test
+test_game_logic.py
+test_window.py
